@@ -1,28 +1,30 @@
 // DataThon 2026 — Single source of truth for all copy
-export const GOOGLE_FORM_LINK = "https://forms.gle/Eg5h2ZpY3MFZvj918";
+export const GOOGLE_FORM_LINK = "https://forms.gle/VhvAvuztu1YkxZ3KA";
+
+export const REGISTRATION_FEE = "₹200 per team";
 
 export const EVENT = {
   name: "DataThon",
   year: "2026",
   tagline: "From Data to Impact",
   format: "1-Day Data Science Workshop + 1-Day Hands-on Hackathon",
-  dates: "25–26 September 2026",
+  dates: "4–5 December 2026",
   dept: "Department of Artificial Intelligence & Machine Learning",
   keywords: ["Learn", "Analyse", "Predict", "Build", "Innovate"],
 };
 
 export const HIGHLIGHTS = [
-  { icon: "📅", value: "25–26 Sept 2026", label: "Event Dates" },
+  { icon: "📅", value: "4–5 Dec 2026", label: "Event Dates" },
   { icon: "📖", value: "1-Day Workshop", label: "Practical DS Foundations" },
   { icon: "💻", value: "1-Day Hackathon", label: "Live Hands-on Challenge" },
   { icon: "👥", value: "3 Members / Team", label: "Team Size" },
-  { icon: "🎓", value: "All Branches", label: "IT & Non-IT Welcome" },
+  { icon: "🎓", value: "All Branches", label: "3rd Year Students Only" },
 ];
 
 export const DAYS = [
   {
     day: "Day 1",
-    date: "25 September 2026",
+    date: "4 December 2026",
     title: "Data Science Workshop",
     subtitle: "From Problem to Prediction",
     desc: "Students master the complete Data Science workflow through practical examples — from defining a problem and cleaning raw data, through exploratory data analysis, all the way to building and evaluating machine learning models.",
@@ -31,7 +33,7 @@ export const DAYS = [
   },
   {
     day: "Day 2",
-    date: "26 September 2026",
+    date: "5 December 2026",
     title: "Data Science Hackathon",
     subtitle: "From Data to Impact",
     desc: "Teams apply the end-to-end Data Science workflow to tackle a real-world problem. Every team receives a unique dataset and problem statement to build, validate, and present a working solution.",
@@ -282,30 +284,30 @@ export const AI_MUST_EXPLAIN = [
 export const ELIGIBILITY_RULES = {
   nonIT: {
     title: "Non-IT Branches",
-    subtitle: "All Years Eligible",
+    subtitle: "3rd Year Only",
     branches: "Mechanical, Civil, Electrical (EEE), ECE, Chemical, Biotech, etc.",
-    years: ["1st Year", "2nd Year", "3rd Year", "4th / Final Year"],
-    status: "All academic batches eligible",
+    years: ["3rd Year"],
+    status: "Only 3rd year students eligible",
     isEligible: true,
   },
   it: {
     title: "IT Branches",
-    subtitle: "All Years Eligible",
+    subtitle: "3rd Year Only",
     branches: "CSE, ISE, AIML, AIDS, Information Technology, etc.",
-    years: ["1st Year", "2nd Year", "3rd Year", "4th / Final Year"],
-    status: "All academic batches eligible",
+    years: ["3rd Year"],
+    status: "Only 3rd year students eligible",
     isEligible: true,
   },
 };
 
 export const CONTACTS = [
-  { name: "Vikas A", phone: "95913 59657", tel: "+919591359657", initial: "V" },
+  { name: "Sohail H", phone: "91486 65890", tel: "+919148665890", initial: "S" },
   { name: "Tuba", phone: "90198 05382", tel: "+919019805382", initial: "T" },
   { name: "Anagha", phone: "90196 10253", tel: "+919019610253", initial: "A" },
 ];
 
 export const TEAM_REQUIREMENTS = [
   { icon: "👥", title: "3 Members / Team", desc: "Team size of three students" },
-  { icon: "🎓", title: "All Branches Eligible", desc: "Open to both IT & Non-IT branches" },
-  { icon: "📚", title: "All Years Welcome", desc: "Open to 1st, 2nd, 3rd & 4th year students" },
+  { icon: "🎓", title: "All Branches Eligible", desc: "Open to students of all branches" },
+  { icon: "📚", title: "3rd Year Only", desc: "Open only to 3rd year students of all branches" },
 ];
