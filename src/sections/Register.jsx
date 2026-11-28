@@ -1,6 +1,7 @@
 import {
   CONTACTS,
   GOOGLE_FORM_LINK,
+  REGISTRATION_FEE,
 } from "../data/content";
 import { AlertBanner, ContactCard } from "../components/UI";
 
@@ -24,7 +25,7 @@ export function Register() {
         <div className="flex flex-wrap justify-center gap-2.5 mb-8">
           {[
             "🌟 Open to All Branches",
-            "🎓 IT & Non-IT Welcome",
+            "🎓 3rd Year Students Only",
             "👥 3 Members / Team",
           ].map((chip) => (
             <span
@@ -41,10 +42,16 @@ export function Register() {
           <AlertBanner
             items={[
               "OPEN TO ALL BRANCHES",
-              "IT & NON-IT STUDENTS",
-              "ALL ACADEMIC YEARS WELCOME",
+              "3RD YEAR STUDENTS ONLY",
+              "₹200 PER TEAM",
             ]}
           />
+        </div>
+
+        {/* Registration Fee Note */}
+        <div className="mb-8 max-w-xl mx-auto rounded-2xl border border-caramel/40 bg-coffee-50 px-5 py-4 text-coffee-950 text-sm sm:text-base">
+          <strong className="font-display font-bold">Note:</strong> Registration fee is{" "}
+          <strong className="font-display font-bold">{REGISTRATION_FEE}</strong>.
         </div>
 
         {/* Primary CTA */}
@@ -118,13 +125,13 @@ export function Footer() {
         </p>
 
         <p className="text-text-muted text-xs sm:text-sm mt-1">
-          25–26 September 2026 &nbsp;|&nbsp; 1-Day Workshop + 1-Day Hackathon
+          4–5 December 2026 &nbsp;|&nbsp; 1-Day Workshop + 1-Day Hackathon
         </p>
 
         <div className="my-6 max-w-lg mx-auto border-t border-border-subtle" />
 
         <p className="text-text-muted text-xs leading-relaxed max-w-lg mx-auto">
-          <strong>Eligibility Summary:</strong> Open to both IT &amp; Non-IT branches across all academic years (1st–4th year).
+          <strong>Eligibility Summary:</strong> Open to all branches — 3rd year students only. Registration fee: ₹200 per team.
         </p>
 
         <p className="text-text-muted text-[11px] mt-4">
