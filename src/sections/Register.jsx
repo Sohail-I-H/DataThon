@@ -1,7 +1,6 @@
 import {
   CONTACTS,
   GOOGLE_FORM_LINK,
-  REGISTRATION_FEE,
 } from "../data/content";
 import { AlertBanner, ContactCard } from "../components/UI";
 
@@ -46,12 +45,6 @@ export function Register() {
               "₹200 PER TEAM",
             ]}
           />
-        </div>
-
-        {/* Registration Fee Note */}
-        <div className="mb-8 max-w-xl mx-auto rounded-2xl border border-caramel/40 bg-coffee-50 px-5 py-4 text-coffee-950 text-sm sm:text-base">
-          <strong className="font-display font-bold">Note:</strong> Registration fee is{" "}
-          <strong className="font-display font-bold">{REGISTRATION_FEE}</strong>.
         </div>
 
         {/* Primary CTA */}
