@@ -6,7 +6,7 @@ export const REGISTRATION_FEE = "₹200 per team";
 export const EVENT = {
   name: "DataThon",
   year: "2026",
-  tagline: "From Data to Impact",
+  tagline: "Turning Data Into Intelligence",
   format: "1-Day Data Science Workshop + 1-Day Hands-on Hackathon",
   dates: "4–5 December 2026",
   dept: "Department of Artificial Intelligence & Machine Learning",
@@ -19,6 +19,12 @@ export const HIGHLIGHTS = [
   { icon: "💻", value: "1-Day Hackathon", label: "Live Hands-on Challenge" },
   { icon: "👥", value: "3 Members / Team", label: "Team Size" },
   { icon: "🎓", value: "All Branches", label: "3rd Year Students Only" },
+  { icon: "🏆", value: "₹5,000 Prize Pool", label: "Cash Prizes for Winners" },
+];
+
+export const PRIZES = [
+  { place: "1st Prize", amount: "₹3,000", icon: "🥇" },
+  { place: "2nd Prize", amount: "₹2,000", icon: "🥈" },
 ];
 
 export const DAYS = [
@@ -35,7 +41,7 @@ export const DAYS = [
     day: "Day 2",
     date: "5 December 2026",
     title: "Data Science Hackathon",
-    subtitle: "From Data to Impact",
+    subtitle: "Turning Data Into Intelligence",
     desc: "Teams apply the end-to-end Data Science workflow to tackle a real-world problem. Every team receives a unique dataset and problem statement to build, validate, and present a working solution.",
     badge: "Day 2 · Hackathon",
     accent: "caramel",
@@ -219,18 +225,18 @@ export const DELIVERABLES = [
 ];
 
 export const PROBLEM_DOMAINS = [
-  { icon: "🎓", domain: "Education", problems: ["Student Academic Performance Predictor", "Student Dropout Risk Prediction"] },
-  { icon: "🚗", domain: "Automobile", problems: ["Used Vehicle Price Prediction"] },
-  { icon: "🏠", domain: "Real Estate", problems: ["Rental Housing Price Prediction"] },
-  { icon: "📊", domain: "Business", problems: ["Customer Churn Prediction"] },
-  { icon: "💳", domain: "Finance", problems: ["Loan Credit Approval Assessment"] },
-  { icon: "👥", domain: "Human Resources", problems: ["Employee Salary Expectation", "Employee Attrition Risk"] },
-  { icon: "🌾", domain: "Agriculture", problems: ["Seasonal Crop Yield Prediction"] },
-  { icon: "💧", domain: "Environment", problems: ["Water Potability Classification", "Air Quality Index Category"] },
-  { icon: "⚡", domain: "Energy", problems: ["Grid Electricity Demand Forecast"] },
-  { icon: "🍽️", domain: "Hospitality", problems: ["Restaurant Rating & Review Impact"] },
-  { icon: "🛒", domain: "Retail & Commerce", problems: ["Customer Purchase Intent Prediction"] },
-  { icon: "🚦", domain: "Transportation", problems: ["Traffic Accident Severity Predictor"] },
+  { icon: "🎓", domain: "Education" },
+  { icon: "🚗", domain: "Automobile" },
+  { icon: "🏠", domain: "Real Estate" },
+  { icon: "📊", domain: "Business" },
+  { icon: "💳", domain: "Finance" },
+  { icon: "👥", domain: "Human Resources" },
+  { icon: "🌾", domain: "Agriculture" },
+  { icon: "💧", domain: "Environment" },
+  { icon: "⚡", domain: "Energy" },
+  { icon: "🍽️", domain: "Hospitality" },
+  { icon: "🛒", domain: "Retail & Commerce" },
+  { icon: "🚦", domain: "Transportation" },
 ];
 
 export const EDA_FLOW = [
