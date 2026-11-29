@@ -1,6 +1,7 @@
 import {
   DELIVERABLES,
   PROBLEM_DOMAINS,
+  PRIZES,
 } from "../data/content";
 import { DomainCard } from "../components/UI";
 
@@ -21,6 +22,27 @@ export function Hackathon() {
               <span className="text-coffee-900 text-xs sm:text-sm font-medium leading-relaxed">
                 {d}
               </span>
+            </div>
+          ))}
+        </div>
+
+        {/* Prizes */}
+        <h3 className="reveal font-serif font-bold text-coffee-950 text-2xl mt-14 mb-2">
+          🏆 Cash Prizes Worth ₹5,000
+        </h3>
+        <p className="reveal text-text-secondary text-sm sm:text-base mb-6">
+          The top two teams of the hackathon take home cash prizes.
+        </p>
+        <div className="reveal grid sm:grid-cols-2 gap-4 max-w-2xl">
+          {PRIZES.map((p) => (
+            <div key={p.place} className="card-warm p-6 flex items-center gap-4">
+              <span className="text-4xl" aria-hidden="true">{p.icon}</span>
+              <div>
+                <div className="font-display font-semibold text-text-secondary text-xs uppercase tracking-wider">
+                  {p.place}
+                </div>
+                <div className="font-serif font-bold text-coffee-950 text-3xl">{p.amount}</div>
+              </div>
             </div>
           ))}
         </div>

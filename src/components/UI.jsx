@@ -139,23 +139,13 @@ export function PipelineFlow({ steps, activeIndex = -1 }) {
 }
 
 // DomainCard
-export function DomainCard({ icon, domain, problems }) {
+export function DomainCard({ icon, domain }) {
   return (
-    <div className="card-warm p-6 flex flex-col gap-3 hover:-translate-y-1 transition-all">
-      <div className="flex items-center gap-3">
-        <span className="w-10 h-10 rounded-xl bg-surface-soft border border-border-subtle flex items-center justify-center text-xl flex-shrink-0">
-          {icon}
-        </span>
-        <h4 className="font-serif font-bold text-coffee-900 text-base">{domain}</h4>
-      </div>
-      <ul className="space-y-2 mt-2 pt-3 border-t border-border-subtle">
-        {problems.map((p) => (
-          <li key={p} className="text-text-secondary text-xs sm:text-sm flex items-start gap-2 leading-snug">
-            <span className="text-caramel font-bold text-xs mt-0.5">›</span>
-            <span>{p}</span>
-          </li>
-        ))}
-      </ul>
+    <div className="card-warm p-6 flex items-center gap-3 h-full hover:-translate-y-1 transition-all">
+      <span className="w-10 h-10 rounded-xl bg-surface-soft border border-border-subtle flex items-center justify-center text-xl flex-shrink-0">
+        {icon}
+      </span>
+      <h4 className="font-serif font-bold text-coffee-900 text-base">{domain}</h4>
     </div>
   );
 }

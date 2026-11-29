@@ -35,7 +35,7 @@ export function About() {
             <div
               className="flex flex-wrap items-center gap-3 sm:gap-4"
               role="img"
-              aria-label="Data to Impact pipeline"
+              aria-label="Turning Data Into Intelligence pipeline"
             >
               {pipeline.map((step, i) => (
                 <span key={step} className="flex items-center gap-3 sm:gap-4">
