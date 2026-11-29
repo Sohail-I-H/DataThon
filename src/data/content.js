@@ -18,7 +18,7 @@ export const HIGHLIGHTS = [
   { icon: "📖", value: "1-Day Workshop", label: "Practical DS Foundations" },
   { icon: "💻", value: "1-Day Hackathon", label: "Live Hands-on Challenge" },
   { icon: "👥", value: "3 Members / Team", label: "Team Size" },
-  { icon: "🎓", value: "All Branches", label: "3rd Year Students Only" },
+  { icon: "🎓", value: "All Branches (Except AIML)", label: "3rd Year Students Only" },
   { icon: "🏆", value: "₹5,000 Prize Pool", label: "Cash Prizes for Winners" },
 ];
 
@@ -299,7 +299,7 @@ export const ELIGIBILITY_RULES = {
   it: {
     title: "IT Branches",
     subtitle: "3rd Year Only",
-    branches: "CSE, ISE, AIML, AIDS, Information Technology, etc.",
+    branches: "CSE, ISE, AIDS, Information Technology, etc. (AIML not eligible)",
     years: ["3rd Year"],
     status: "Only 3rd year students eligible",
     isEligible: true,
@@ -314,6 +314,6 @@ export const CONTACTS = [
 
 export const TEAM_REQUIREMENTS = [
   { icon: "👥", title: "3 Members / Team", desc: "Team size of three students" },
-  { icon: "🎓", title: "All Branches Eligible", desc: "Open to students of all branches" },
-  { icon: "📚", title: "3rd Year Only", desc: "Open only to 3rd year students of all branches" },
+  { icon: "🎓", title: "All Branches Except AIML", desc: "Open to students of all branches except AIML" },
+  { icon: "📚", title: "3rd Year Only", desc: "Open only to 3rd year students of all branches except AIML" },
 ];
