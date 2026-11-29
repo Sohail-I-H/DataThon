@@ -46,6 +46,17 @@ export default function Hero() {
             ))}
           </div>
 
+          {/* BEC-only notice */}
+          <div className="mb-8 flex justify-center">
+            <div
+              role="note"
+              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-coffee-100 border border-coffee-200 text-coffee-900 text-sm sm:text-base font-display font-semibold"
+            >
+              <span aria-hidden="true">🏫</span>
+              <span>This event is only for BEC students</span>
+            </div>
+          </div>
+
           {/* CTAs */}
           {/* CTA */}
           <div className="flex justify-center items-center">

@@ -2,7 +2,7 @@ import {
   CONTACTS,
   GOOGLE_FORM_LINK,
 } from "../data/content";
-import { AlertBanner, ContactCard } from "../components/UI";
+import { ContactCard } from "../components/UI";
 
 
 export function Register() {
@@ -36,15 +36,15 @@ export function Register() {
           ))}
         </div>
 
-        {/* Alert Banner */}
+        {/* BEC-only notice */}
         <div className="mb-10 max-w-xl mx-auto">
-          <AlertBanner
-            items={[
-              "ALL BRANCHES EXCEPT AIML",
-              "3RD YEAR STUDENTS ONLY",
-              "₹200 PER TEAM",
-            ]}
-          />
+          <div
+            role="note"
+            className="flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-coffee-100 border border-coffee-200 text-coffee-900 text-sm sm:text-base font-display font-semibold"
+          >
+            <span aria-hidden="true">🏫</span>
+            <span>This event is only for BEC students</span>
+          </div>
         </div>
 
         {/* Primary CTA */}
